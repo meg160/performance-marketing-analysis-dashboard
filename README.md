@@ -34,3 +34,6 @@ This project analyzes marketing campaign performance using Power BI and DAX.
 
 ## Project Screenshot
 (Add screenshot here later)
+
+<img width="1301" height="727" alt="image" src="https://github.com/user-attachments/assets/50a84d55-c516-42f6-a7d5-faed73d0039c" />
+
