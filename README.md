@@ -33,7 +33,8 @@ This project analyzes marketing campaign performance using Power BI and DAX.
 - Customer engagement differed across segments
 
 ## Project Screenshot
-(Add screenshot here later)
+<img width="1296" height="746" alt="image1 1" src="https://github.com/user-attachments/assets/6851433e-dc0f-49ec-b89a-84309f5e5d4f" />
+
 
 <img width="1301" height="727" alt="image" src="https://github.com/user-attachments/assets/50a84d55-c516-42f6-a7d5-faed73d0039c" />
 
